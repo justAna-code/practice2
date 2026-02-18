@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Задание 3</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<body>
+<div class="container-fluid">
+    <h1>Различные блоки</h1>
+</div>
+        </div>
+    </div>
+    <div class="row g-0">
+        <div class="col-6">
+            <div style="background:lightcoral; border:1px solid black; padding:5px; text-align:center; height:40px;">
+                Первый
+            </div>
+        </div>
+        <div class="col-6">
+            <div style="background:lightskyblue; border:1px solid black; padding:5px; text-align:center; height:40px;">
+                Второй
+            </div>
+        </div>
+    </div>
+    <div class="row g-0 mt-3">
+        <div class="col-2">
+            <div style="background:lightcoral; border:1px solid black; padding:10px; text-align:center; height:40px;">
+                Первый
+            </div>
+        </div>
+        <div class="col-2">
+            <div style="background:lightblue; border:1px solid black; padding:10px; text-align:center; height:40px;">
+                Второй
+            </div>
+        </div>
+        <div class="col-2">
+            <div style="background:lightgreen; border:1px solid black; padding:10px; text-align:center; height:40px;">
+                Третий
+            </div>
+        </div>
+        <div class="col-2">
+            <div style="background:green; border:1px solid black; padding:10px; text-align:center; height:40px;">
+                Четвертый
+            </div>
+        </div>
+        <div class="col-2">
+            <div style="background:beige; border:1px solid black; padding:10px; text-align:center; height:40px;">
+                Пятый
+            </div>
+        </div>
+        <div class="col-2">
+            <div style="background:gray; border:1px solid black; padding:10px; text-align:center; height:40px;">
+                Шестой
+            </div>
+        </div>
+    </div>
+<div class="row g-0 mt-3">
+        <div class="col-3">
+            <div style="background:lightcoral; border:1px solid black; padding:10px; text-align:center;height:40px;">
+                Первый
+            </div>
+        </div>
+        <div class="col-3">
+            <div style="background:lightblue; border:1px solid black; padding:10px; text-align:center;height:40px;">
+                Второй
+            </div>
+        </div>
+        <div class="col-2">
+            <div style="background:lightcoral; border:1px solid black; padding:10px; text-align:center;height:40px;">
+                Первый
+            </div>
+        </div>
+        <div class="col-2">
+            <div style="background:lightblue; border:1px solid black; padding:10px; text-align:center;height:40px;">
+                Второй
+            </div>
+        </div>
+        <div class="col-2">
+            <div style="background:lightgreen; border:1px solid black; padding:10px; text-align:center;height:40px;">
+                Третий
+            </div>
+        </div>
+    </div>
+    <div class="text-center mt-3">
+        <a href="ex4.html" class="btn btn-success">Перейти к четвертому заданию</a>
+    </div>
+</div>
+
+</body>
+</html>
